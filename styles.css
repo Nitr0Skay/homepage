@@ -7,6 +7,7 @@
 :root {
     --main-color: hsl(223, 100%, 64%);
     --bg-color: hsl(223, 100%, 94%);
+    --nav-border: 3px solid var(--main-color);
 }
 
 html {
@@ -45,6 +46,7 @@ nav a {
     color: black;
     text-decoration: none;
     font-size: 1.5rem;
+    transition: color 1s ease-in-out;
 }
 
 nav ul {
@@ -56,9 +58,31 @@ nav ul {
 }
 
 nav li {
+    border: var(--nav-border);
+    border-top: 1px dotted white;
     flex: 1 1 0;
-    border: 3px solid var(--main-color);
     padding: 1rem;
+    position: relative;
+    z-index: 1;
+}
+
+nav li::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    height: 0;
+    inset: 0;
+    width: 100%;
+    transition: height 0.5s ease-in-out;
+    background-color: var(--main-color);
+}
+
+nav li:hover a {
+    color: white;
+}
+
+nav li:hover::before {
+    height: 100%;
 }
 
 main {
