@@ -18,7 +18,6 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: space-between;
     background-color: var(--bg-color);
 }
 
@@ -79,6 +78,7 @@ footer {
     text-align: center;
     font-size: 2rem;
     font-weight: 400;
+    margin-top: auto;
 }
 
 header a, footer a {
