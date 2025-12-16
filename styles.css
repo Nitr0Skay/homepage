@@ -41,6 +41,12 @@ nav {
     width: 100%;
 }
 
+nav a {
+    color: black;
+    text-decoration: none;
+    font-size: 1.5rem;
+}
+
 nav ul {
     width: 100%;
     list-style-type: none;
@@ -68,6 +74,7 @@ main {
 
 p {
     margin: 1rem;
+    font-size: 1.2rem;
 }
 
 footer {
