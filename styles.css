@@ -115,6 +115,11 @@ footer {
 header a, footer a {
     color: white;
     text-decoration: none;
+    transition: 0.5s all;
+}
+
+header a:hover {
+    color: var(--bg-color);
 }
 
 #nickname {
@@ -125,4 +130,22 @@ header a, footer a {
 #nickname:hover {
     text-decoration: none;
     color: gold;
+}
+
+@media (max-width: 48rem) {
+    main {
+        min-width: 16rem;
+        max-width: 32rem;
+        text-align: justify;
+    }
+
+    h2 {
+        margin: 2rem 4px;
+    }
+
+    p {
+        margin: 1.2rem;
+        line-height: 1.2;
+        font-size: 1.6rem;
+    }
 }
